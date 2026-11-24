@@ -17,3 +17,5 @@
 "If and If-Else Program Explanation": https://youtu.be/dN-ZPx8hbnM
 
 "Nested If-Else Program Explanation": https://youtu.be/xnIFxnZ9XNo
+
+"Compounded Conditionals Explanation Video": https://youtu.be/0ptDHckHkbc
