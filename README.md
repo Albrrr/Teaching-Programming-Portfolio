@@ -21,3 +21,6 @@
 "Compounded Conditionals Explanation Video": https://youtu.be/0ptDHckHkbc
 
 "Abstraction Program Explanation Video": https://youtu.be/AN7fFAkS2CM
+
+"Programming with Lists": https://youtu.be/wneUW5bHE9A
+
